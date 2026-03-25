@@ -4,6 +4,22 @@
 
 Simply Log is a high-performance, portable Node.js application designed as a lightweight, self-hosted alternative for monitoring logs and exceptions from your remote Unity instances. Get real-time feedback from your mobile, VR, PC, or console builds with ease!
 
+## 💎 Simply Log Pro
+
+Need more power? Unlock unlimited log capacity with Simply Log Pro.
+
+[Buy Simply Log Pro License](https://danthedev.lemonsqueezy.com/)
+
+*License keys can be entered within the settings menu inside the application.*
+
+### Free vs. Pro Version Comparison
+
+| Feature | Free Version | Pro Version |
+| :--- | :--- | :--- |
+| **Max Log Capacity** | 1,000 logs (circular buffer) | **Unlimited** |
+
+*In the free version, once the 1,000 log limit is reached, the earliest log is removed to make space for new entries.*
+
 ## ✨ Features
 
 *   **Unity-First Development:** Tailored for Unity's ecosystem. High performance, quick integration, and one-time configuration setups.
@@ -20,7 +36,7 @@ Getting Simply Log up and running is straightforward!
 
 ### 1. Download and Run the Server
 
-1.  **Download:** Grab the latest release for your operating system (Windows/Linux) from the [GitHub Releases page](LINK_TO_GITHUB_RELEASES_PAGE_HERE).
+1.  **Download:** Grab the latest release for your operating system (Windows/Linux) from the [GitHub Releases page](https://github.com/DanielSerebro/SimplyLog/releases/tag/Release).
 2.  **Extract:** Unzip the downloaded archive to a location of your choice.
 3.  **Run:**
     *   **Windows:** Double-click `simplylog-win.exe`.
